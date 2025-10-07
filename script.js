@@ -1,3 +1,5 @@
+
+
 // Scroll animation for drinks
 function animateOnScroll() {
     const drinks = document.querySelectorAll('.drink.animate');
